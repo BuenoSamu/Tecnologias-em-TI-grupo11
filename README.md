@@ -18,7 +18,6 @@ Projeto desenvolvido em equipe pelos seguintes integrantes:
 | :--- | :--- |
 | Samuel Bueno | [@BuenoSamu](https://github.com/BuenoSamu) |
 | Vitor Cortelacci | [@Vetor07](https://github.com/Vetor07) |
-| Fabricio Oliveira | [@oliveirafabriciop](https://github.com/oliveirafabriciop) |
 
 ## Arquitetura do Sistema
 
